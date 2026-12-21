@@ -1,0 +1,24 @@
+{
+  "general": {
+    "updateSource": "cnb"
+  },
+  "languages": {
+    "java": {
+      "maven": {
+        "downloadSources": true
+      }
+    }
+  },
+  "vcs": {
+    "commit": {
+      "nonModal": false
+    },
+    "confirmation": {
+      "showUpdateOptions": false
+    },
+    "git": {
+      "autoUpdateOnPushRejected": true,
+      "updateMethod": "rebase"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "appearance": {
+    "compactMode": true,
+    "mainToolbar": {
+      "hidden": [],
+      "left": [
+        "project",
+        "vcs.branch",
+        "action:vcs.update",
+        "action:vcs.commit",
+        "action:vcs.push",
+        "action:vcs.rollback",
+        "action:vcs.showHistory",
+        "action:vcs.showDiff"
+      ],
+      "right": [
+        "build.project",
+        "run.widget",
+        "action:navigate.searchEverywhere"
+      ]
+    },
+    "showToolWindowNames": false,
+    "theme": "dark"
+  }
+}

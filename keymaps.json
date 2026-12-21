@@ -1,0 +1,325 @@
+{
+  "customKeymaps": {
+    "custom.netbeans-phpstorm": {
+      "name": "NetBeans (PhpStorm)",
+      "overrides": {
+        "build.buildModule": [
+          "F9"
+        ],
+        "build.buildProject": [
+          "F11"
+        ],
+        "build.rebuildProject": [
+          "Shift+F11"
+        ],
+        "code.collapseBlock": [],
+        "code.collapseRecursively": [],
+        "code.commentLine": [
+          "Ctrl+Shift+C",
+          "Ctrl+NumpadDivide"
+        ],
+        "code.completeStatement": [
+          "Ctrl+Shift+Enter",
+          "Ctrl+;"
+        ],
+        "code.completion": [
+          "Ctrl+Space",
+          "Ctrl+\\"
+        ],
+        "code.cyclicExpandWord": [],
+        "code.cyclicExpandWordBackward": [
+          "Ctrl+K"
+        ],
+        "code.deleteLine": [
+          "Ctrl+E"
+        ],
+        "code.duplicateLine": [
+          "Ctrl+D",
+          "Ctrl+Shift+Down",
+          "Ctrl+Shift+Up"
+        ],
+        "code.expandAllToLevel1": [],
+        "code.expandAllToLevel2": [],
+        "code.expandAllToLevel3": [],
+        "code.expandAllToLevel4": [],
+        "code.expandAllToLevel5": [],
+        "code.expandRecursively": [
+          "Ctrl+NumpadMultiply"
+        ],
+        "code.expandToLevel1": [],
+        "code.expandToLevel2": [],
+        "code.expandToLevel3": [],
+        "code.expandToLevel4": [],
+        "code.expandToLevel5": [],
+        "code.expressionTypeInfo": [],
+        "code.extendSelection": [
+          "Alt+Shift+."
+        ],
+        "code.foldSelection": [],
+        "code.implementMethods": [],
+        "code.moveStatementDown": [
+          "Alt+Shift+PageDown"
+        ],
+        "code.moveStatementUp": [
+          "Alt+Shift+PageUp"
+        ],
+        "code.optimizeImports": [
+          "Ctrl+Shift+I"
+        ],
+        "code.overrideMethods": [],
+        "code.quickDefinition": [],
+        "code.reformat": [
+          "Alt+Shift+F"
+        ],
+        "code.shrinkSelection": [
+          "Alt+Shift+,"
+        ],
+        "code.toggleCase": [
+          "Ctrl+U S"
+        ],
+        "code.unwrap": [],
+        "debug.evaluate": [
+          "Ctrl+F9"
+        ],
+        "debug.resume": [
+          "F5"
+        ],
+        "debug.runToCursor": [
+          "F4"
+        ],
+        "debug.stepOut": [
+          "Ctrl+F7"
+        ],
+        "diff.applyLeftSide": [],
+        "diff.applyRightSide": [],
+        "diff.nextFile": [
+          "Ctrl+Alt+PageDown"
+        ],
+        "diff.prevFile": [
+          "Ctrl+Alt+PageUp"
+        ],
+        "edit.redo": [
+          "Ctrl+Shift+Z",
+          "Alt+Shift+Backspace",
+          "Ctrl+Y"
+        ],
+        "editor.closeAllTabs": [
+          "Ctrl+Shift+W",
+          "Ctrl+Shift+F4"
+        ],
+        "editor.closeTab": [
+          "Ctrl+F4",
+          "Ctrl+W"
+        ],
+        "editor.copyPathReference": [],
+        "editor.decreaseFontSize": [],
+        "editor.increaseFontSize": [],
+        "editor.matchBrace": [],
+        "editor.nextSplitter": [
+          "Alt+PageDown"
+        ],
+        "editor.nextTab": [
+          "Ctrl+Alt+PageDown",
+          "Ctrl+PageDown"
+        ],
+        "editor.prevSplitter": [
+          "Alt+PageUp"
+        ],
+        "editor.prevTab": [
+          "Ctrl+Alt+PageUp",
+          "Ctrl+PageUp"
+        ],
+        "editor.scrollToCenter": [],
+        "file.newProject": [
+          "Ctrl+Shift+N"
+        ],
+        "file.openRecent": [
+          "Ctrl+Shift+O"
+        ],
+        "file.save": [
+          "Ctrl+S",
+          "Ctrl+Shift+S"
+        ],
+        "find.replaceInFile": [
+          "Ctrl+H"
+        ],
+        "localHistory.recentChanges": [],
+        "navigate.back": [
+          "Alt+Left",
+          "Button4"
+        ],
+        "navigate.customRegion": [],
+        "navigate.fileStructure": [
+          "Ctrl+F12",
+          "Ctrl+Shift+F12"
+        ],
+        "navigate.findAction": [
+          "Ctrl+I"
+        ],
+        "navigate.forward": [
+          "Alt+Right",
+          "Button5"
+        ],
+        "navigate.gotoBookmark0": [],
+        "navigate.gotoBookmark1": [],
+        "navigate.gotoBookmark2": [],
+        "navigate.gotoBookmark3": [],
+        "navigate.gotoBookmark4": [],
+        "navigate.gotoBookmark5": [],
+        "navigate.gotoBookmark6": [],
+        "navigate.gotoBookmark7": [],
+        "navigate.gotoBookmark8": [],
+        "navigate.gotoBookmark9": [],
+        "navigate.gotoClass": [
+          "Ctrl+O"
+        ],
+        "navigate.gotoFile": [
+          "Alt+Shift+O"
+        ],
+        "navigate.gotoSymbol": [
+          "Ctrl+Alt+Shift+O"
+        ],
+        "navigate.implementation": [
+          "Ctrl+Alt+Button1"
+        ],
+        "navigate.nextBookmark": [
+          "Ctrl+Shift+."
+        ],
+        "navigate.nextError": [
+          "F2",
+          "Ctrl+."
+        ],
+        "navigate.nextHighlightedUsage": [
+          "Alt+Down"
+        ],
+        "navigate.nextMethod": [
+          "Ctrl+Alt+Down"
+        ],
+        "navigate.prevBookmark": [
+          "Ctrl+Shift+,"
+        ],
+        "navigate.prevError": [
+          "Shift+F2",
+          "Ctrl+,"
+        ],
+        "navigate.prevHighlightedUsage": [
+          "Alt+Up"
+        ],
+        "navigate.previousMethod": [
+          "Ctrl+Alt+Up"
+        ],
+        "navigate.recentFiles": [
+          "Shift+F4"
+        ],
+        "navigate.selectIn": [
+          "Ctrl+Shift+1",
+          "Ctrl+Shift+2",
+          "Ctrl+Shift+3",
+          "Ctrl+Shift+9"
+        ],
+        "navigate.showBookmarks": [
+          "Ctrl+Shift+M"
+        ],
+        "navigate.superMethod": [
+          "Ctrl+Shift+P"
+        ],
+        "navigate.toggleBookmark": [],
+        "navigate.toggleBookmark0": [],
+        "navigate.toggleBookmark1": [],
+        "navigate.toggleBookmark2": [],
+        "navigate.toggleBookmark3": [],
+        "navigate.toggleBookmark4": [],
+        "navigate.toggleBookmark5": [],
+        "navigate.toggleBookmark6": [],
+        "navigate.toggleBookmark7": [],
+        "navigate.toggleBookmark8": [],
+        "navigate.toggleBookmark9": [],
+        "navigate.typeHierarchy": [
+          "Alt+Shift+F12"
+        ],
+        "project.copyElement": [],
+        "project.newFile": [
+          "Alt+Insert",
+          "Ctrl+N"
+        ],
+        "project.rename": [
+          "Ctrl+R"
+        ],
+        "refactor.extractConstant": [
+          "Alt+Shift+C"
+        ],
+        "refactor.extractField": [
+          "Alt+Shift+E"
+        ],
+        "refactor.extractMethod": [
+          "Alt+Shift+M"
+        ],
+        "refactor.extractVariable": [
+          "Alt+Shift+V"
+        ],
+        "refactor.inline": [],
+        "refactor.move": [
+          "Ctrl+M"
+        ],
+        "refactor.rename": [
+          "Ctrl+R"
+        ],
+        "run.debug": [
+          "Ctrl+F5"
+        ],
+        "run.debugContext": [
+          "Ctrl+Shift+F5",
+          "Alt+Shift+F5"
+        ],
+        "run.rerun": [],
+        "run.run": [
+          "F6"
+        ],
+        "run.runContext": [
+          "Alt+Shift+F6",
+          "Shift+F6"
+        ],
+        "run.stop": [
+          "Shift+F5",
+          "Ctrl+Shift+Delete"
+        ],
+        "toolwindow.bookmarks": [],
+        "toolwindow.closeContent": [],
+        "toolwindow.find": [
+          "Alt+Shift+U",
+          "Ctrl+Shift+0",
+          "Alt+2"
+        ],
+        "toolwindow.hideAll": [],
+        "toolwindow.problems": [
+          "Alt+6",
+          "Ctrl+6"
+        ],
+        "toolwindow.project": [
+          "Ctrl+1",
+          "Ctrl+2",
+          "Ctrl+3",
+          "Alt+1"
+        ],
+        "toolwindow.structure": [
+          "Ctrl+7",
+          "Alt+7"
+        ],
+        "vcs.changelist.edit": [
+          "Ctrl+R"
+        ],
+        "vcs.changelist.move": [],
+        "vcs.commit": [],
+        "vcs.shelf.rename": [
+          "Ctrl+R"
+        ],
+        "vcs.showMessageHistory": [
+          "Ctrl+M",
+          "Shift+F4"
+        ]
+      },
+      "parent": "intellij-windows"
+    }
+  },
+  "keymap": "custom.netbeans-phpstorm"
+}

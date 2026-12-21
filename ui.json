@@ -1,0 +1,4 @@
+{
+  "openidea.markdown.defaultMode": "preview",
+  "openidea.vcs.diffOptions": "{\"mode\":\"split\",\"ignore\":\"none\",\"highlight\":\"words\",\"collapse\":false,\"syncScroll\":true,\"alignChanges\":false,\"softWrap\":null}"
+}

@@ -1,0 +1,21 @@
+{
+  "editor": {
+    "appearance": {
+      "hardWrapGuides": false
+    },
+    "codeStyle": {
+      "languages": {
+        "json": {
+          "indent": 4
+        },
+        "jsonc": {
+          "indent": 4
+        },
+        "scss": {
+          "indent": 4
+        }
+      }
+    },
+    "colorScheme": "dark"
+  }
+}
